@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "/Users/ludvigsegerberg/Library/Application Support/Coursier/bin/.scala-cli.aux",
+    "bsp",
+    "--json-options",
+    "/Users/ludvigsegerberg/ScalaO/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "/Users/ludvigsegerberg/ScalaO/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "/Users/ludvigsegerberg/ScalaO/.scala-build/ide-envs.json",
+    "/Users/ludvigsegerberg/ScalaO"
+  ],
+  "version": "1.9.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}

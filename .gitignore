@@ -1,0 +1,47 @@
+# ========================
+# Scala / SBT
+# ========================
+
+# Build directories
+target/
+project/target/
+
+# SBT specific
+.cache/
+lib_managed/
+src_managed/
+.bloop/
+
+# ========================
+# IDEs
+# ========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# ========================
+# Logs and temp files
+# ========================
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# ========================
+# Other
+# ========================
+*.class
+*.jar
+*.war
+*.ear
